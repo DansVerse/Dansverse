@@ -1,16 +1,19 @@
-## Hi there 👋
+# Daniel dos Santos Silveira
 
-<!--
-**DansVerse/Dansverse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Técnico em Informática em formação pelo Senac RS (conclusão prevista para março de 2027), de Gravataí/RS. Busco a primeira oportunidade profissional em **suporte técnico/hardware** ou **design gráfico e digital**.
 
-Here are some ideas to get you started:
+## Projetos em destaque
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Labbooking](https://github.com/DansVerse/Labbooking)** — sistema de reservas de laboratório em Python, projeto integrador do Senac, com usuários, reservas, lixeira e dados em JSON.
+- **[Estoque / StockFlow Pro](https://github.com/DansVerse/Estoque)** — sistema web de controle de estoque com Node.js, Express e Socket.IO, interface web e integração com Excel via Python.
+- **Strata3D** — protótipo de aplicativo no Figma para marca de filamento e impressão 3D: identidade visual, seis telas navegáveis e mockups de produto.
+
+## O que eu uso
+
+Python · Node.js · HTML/CSS · Git/GitHub · Figma · Canva Pro · Pacote Office
+
+Também monto, mantenho e diagnostico computadores — inclusive meu próprio PC — e trabalho com impressão 3D.
+
+## Contato
+
+- LinkedIn: [linkedin.com/in/daniel-dos-santos-silveira-b923143b3](https://www.linkedin.com/in/daniel-dos-santos-silveira-b923143b3)
